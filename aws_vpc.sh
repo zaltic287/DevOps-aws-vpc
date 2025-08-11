@@ -19,9 +19,6 @@
 #   LASTEDIT:  05/6/2020
 #   AUTHOR:    Serigne Saliou NDIAYE
 #   EMAIL:     ndiayeserignesaliou09@gmail.com
-#   REVISIONS:
-#       0.1.0  03/18/2017 - first release
-#       0.0.1  02/25/2017 - work in progress
 #
 #==============================================================================
 #   MODIFY THE SETTINGS BELOW
@@ -270,3 +267,4 @@ aws ec2 delete-vpc --vpc-id $VPC_ID
 #3. Supprimez la table de routage personnalisée:
 aws ec2 delete-route-table --route-table-id $ROUTE_TABLE_ID
 echo "Suppression términée"
+
